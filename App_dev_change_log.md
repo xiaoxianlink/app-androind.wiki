@@ -1,5 +1,14 @@
 # 小仙车务APP服务器端更新日志
 
+> 2016-5-25 APP2.0
+=======================================================
+1. Application/Admin_new/Controller/JiaoyiController.class.php
+    - 728行 sql字段修改
+2. Application/Weixin/Controller/ScanController.class.php
+    - 402-408行 新单推送加判断
+2. 数据库修改
+    - ALTER TABLE `cw_expend` ADD `user_bank` VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL COMMENT '开户银行' AFTER `tixian_name`;
+
 > 2016-5-6 APP1.4
 =======================================================
 1. application/Weixin/Controller/ScanController.class.php
