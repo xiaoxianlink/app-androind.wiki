@@ -9,6 +9,15 @@
 2. 数据库修改
     - ALTER TABLE `cw_expend` ADD `user_bank` VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL COMMENT '开户银行' AFTER `tixian_name`;
 
+> 2016-5-24 APP1.9
+=======================================================
+* 以下文件增加配置项 define(req_time,'60'); //短信发送间隔控制，单位秒。
+    - /var/www/appapi/application/Weixin/Conf
+    - /var/www/zndev/application/Weixin/Conf
+    - /var/www/wxdev/application/Weixin/Conf
+* crontab 增加订单即将超时提醒器
+    - */5 * * * * wget -a /var/tmp/appapi-overdue_remind.log -O /var/tmp/appapi-overdue_remind.txt 'http://appapi.xiaoxianlink.com/index.php?g=xiaoxian&m=Xindan&a=overdue_remind'  &>> /var/tmp/appapi-overdue_remind.out'
+
 > 2016-5-6 APP1.4
 =======================================================
 1. application/Weixin/Controller/ScanController.class.php
