@@ -109,8 +109,6 @@
     7. application/Weixin/Conf/config.php
        -（参数配置添加   49--82）
     8. application/Common/getui  个推集成
-
 * SQL语句：
-
-> ALTER TABLE `cw_message` ADD `order_id` INT(11) NOT NULL COMMENT '订单id' ;
-> CREATE TABLE `os_chewu`.`cw_version` ( `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '自增长主键' , `url` VARCHAR(128) NOT NULL COMMENT '下载地址' , `version` VARCHAR(16) NOT NULL COMMENT '版本号' , `extra` VARCHAR(256) NOT NULL COMMENT '版本说明' , `is_must` INT(11) NOT NULL COMMENT '是否强制更新，0否 1是' , `update_time` INT(11) NOT NULL COMMENT '更新时间' , PRIMARY KEY (`id`) ) ENGINE = MyISAM COMMENT = '版本更新';
+>> ALTER TABLE `cw_message` ADD `order_id` INT(11) NOT NULL COMMENT '订单id' ;
+>> CREATE TABLE `os_chewu`.`cw_version` ( `id` INT(11) NOT NULL AUTO_INCREMENT COMMENT '自增长主键' , `url` VARCHAR(128) NOT NULL COMMENT '下载地址' , `version` VARCHAR(16) NOT NULL COMMENT '版本号' , `extra` VARCHAR(256) NOT NULL COMMENT '版本说明' , `is_must` INT(11) NOT NULL COMMENT '是否强制更新，0否 1是' , `update_time` INT(11) NOT NULL COMMENT '更新时间' , PRIMARY KEY (`id`) ) ENGINE = MyISAM COMMENT = '版本更新';
