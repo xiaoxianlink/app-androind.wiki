@@ -6,8 +6,9 @@
     - 728行 sql字段修改
 2. Application/Weixin/Controller/ScanController.class.php
     - 402-408行 新单推送加判断
-2. 数据库修改
+3. 数据库修改
     - ALTER TABLE `cw_expend` ADD `user_bank` VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL COMMENT '开户银行' AFTER `tixian_name`;
+
 
 > 2016-5-24 APP1.9
 =======================================================
