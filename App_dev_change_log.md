@@ -3,7 +3,9 @@
 > 2016-5-31 APP2.0
 =======================================================
 1. tpl_admin/simpleboot/Admin_new/Xitong/version_edit.html
-    - 22行 替换<td><textarea rows="2" cols="20" name="extra" class="inputtext" style="height:100px;width:500px;">{$data.extra}</textarea></td>
+    - 22行 
+替换
+<td><textarea rows="2" cols="20" name="extra" class="inputtext" style="height:100px;width:500px;">{$data.extra}</textarea></td>
 
 > 2016-5-25 APP2.0
 =======================================================
