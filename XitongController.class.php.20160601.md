@@ -1,4 +1,6 @@
-> yhedit_post()方法替换
+> file:Application/Admin_new/Controller/XitongController.class.php
+
+> yhedit_post()方法替换 2016-06-01
 
 
     $id = $_REQUEST['id'];  
