@@ -3,7 +3,7 @@
 > 2016-6-1 APP2.1
 =======================================================
 1. Application/Admin_new/Controller/XitongController.class.php
-    - [yhedit_post()方法替换](XitongController.class.php), 解决银行信息编辑时图片信息丢失问题
+    - [yhedit_post()方法替换](XitongController.class.php.20160601), 解决银行信息编辑时图片信息丢失问题
 
     
 > 2016-5-31 APP2.0
