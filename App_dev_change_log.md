@@ -1,19 +1,9 @@
 # 小仙车务APP服务器端更新日志
 
-> 2016-6-1 APP2.1
+> 2016-5-27 APP2.1
 =======================================================
 1. Application/Admin_new/Controller/XitongController.class.php
     - [yhedit_post()方法替换](XitongController.class.php.20160601), 解决银行信息编辑时图片信息丢失问题
-
-    
-> 2016-5-31 APP2.0
-=======================================================
-1. 替换version_edit.html的一行，让app版本管理说明编辑时可以显示
-    - tpl_admin/simpleboot/Admin_new/Xitong/version_edit.html
-    - 22行 替换
-    
-`<td><textarea rows="2" cols="20" name="extra" class="inputtext" style="height:100px;width:500px;">{$data.extra}</textarea></td>
-`
 
 
 > 2016-5-25 APP2.0
@@ -24,6 +14,13 @@
     - 402-408行 新单推送加判断
 3. 数据库修改
     - ALTER TABLE `cw_expend` ADD `user_bank` VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL COMMENT '开户银行' AFTER `tixian_name`;
+4. 替换version_edit.html的一行，让app版本管理说明编辑时可以显示
+    - tpl_admin/simpleboot/Admin_new/Xitong/version_edit.html
+    - 22行 替换
+    
+`<td><textarea rows="2" cols="20" name="extra" class="inputtext" style="height:100px;width:500px;">{$data.extra}</textarea></td>
+`
+
 
 
 > 2016-5-24 APP1.9
